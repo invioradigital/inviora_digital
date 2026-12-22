@@ -1,0 +1,12 @@
+Inviora Digital
+Site vitrine et trois démonstrations interactives
+
+Pour consulter le site sur votre ordinateur, décompressez le fichier ZIP et ouvrez index.html. Chaque page contient ses propres images, polices et scripts. Conservez les dossiers creche, ecole et salon à côté de la page d’accueil pour pouvoir passer d’une page à l’autre.
+
+Pour une mise en ligne sur GitHub Pages, placez le contenu décompressé à la racine du dossier publié. Conservez les fichiers de configuration de votre domaine, notamment le fichier CNAME s’il existe. Aucune installation ni compilation n’est nécessaire.
+
+Le formulaire du studio ouvre WhatsApp avec un message à relire avant envoi. Le destinataire est Inviora Digital au 07 08 49 46 00. Le lien de courriel utilise inviora.digital@gmail.com. Ces actions dépendent de l’accès à Internet et des applications installées.
+
+Petit Soleil, École Atlas et Maison Noura sont des établissements fictifs. Leurs formulaires simulent une visite, une préinscription ou un rendez-vous. Aucune de ces simulations n’envoie ni n’enregistre de demande.
+
+Les licences des polices sont regroupées dans le dossier Licences.
